@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1765443805961,
+    "name": "Taze Antrikot",
+    "price": 1500,
+    "unit": "kg"
+  },
+  {
+    "id": 1765443821459,
+    "name": "Tüp Kalamar",
+    "price": 450,
+    "unit": "kg"
+  },
+  {
+    "id": 1765443845534,
+    "name": "Karides KG",
+    "price": 618,
+    "unit": "kg"
+  }
+]
